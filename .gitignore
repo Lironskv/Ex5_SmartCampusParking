@@ -1,0 +1,23 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+*.iml
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# IntelliJ local database connection cache
+.idea/dataSources/
+.idea/dataSources*.xml
+
+# Submission screenshots (they are in the Word submission, not part of the code)
+screenshots/
